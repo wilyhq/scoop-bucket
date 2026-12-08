@@ -1,5 +1,5 @@
 {
-    "version": "0.1.15",
+    "version": "0.1.17",
     "description": "wily CLI: browser cores, profiles and the wily API from a terminal",
     "homepage": "https://wily.bot/",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "Updates itself from updates.wily.bot: `wily self-update`.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wilyhq/wily/releases/download/v0.1.15/wily-0.1.15-f413bfc-windows-x64.zip",
-            "hash": "d0c37c7f31c05429e3a2e1bef04429b296352ff4cbdd6997758db6761d50c104"
+            "url": "https://github.com/wilyhq/wily/releases/download/v0.1.17/wily-0.1.17-d0b35d1-windows-x64.zip",
+            "hash": "f5cc930ee5b6c4d4cbd468391e774436fadc210add81c2ab3f5b942c086de81a"
         }
     },
     "bin": "wily.exe"
